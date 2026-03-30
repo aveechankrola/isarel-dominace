@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Israel Dominance | History, Leaders, War Cost</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+	<style>
+		:root {
+			--ink: #132c3d;
+			--sea: #0d84bb;
+			--sky: #ecf7ff;
+			--panel: rgba(255, 255, 255, 0.88);
+			--line: rgba(16, 39, 54, 0.17);
+			--warm: #f49827;
+			--warm-strong: #db7700;
+			--danger: #b43030;
+		}
+
+		* {
+			box-sizing: border-box;
+		}
+
+		body {
+			margin: 0;
+			font-family: "Outfit", "Segoe UI", sans-serif;
+			color: var(--ink);
+			background:
+				radial-gradient(45rem 45rem at 12% 12%, rgba(255, 255, 255, 0.5), transparent 52%),
+				radial-gradient(30rem 30rem at 90% 80%, rgba(244, 152, 39, 0.22), transparent 55%),
+				linear-gradient(155deg, #d8f1ff 0%, #c6e7f8 37%, #eef7fd 100%);
+			min-height: 100vh;
+		}
+
+		.page {
+			width: min(1100px, calc(100% - 2.2rem));
+			margin: 1.3rem auto 3rem;
+		}
+
+		header {
+			position: relative;
+			padding: 2.9rem 1.3rem 2.2rem;
+			border-radius: 26px;
+			overflow: hidden;
+			background:
+				linear-gradient(130deg, rgba(17, 116, 161, 0.96) 0%, rgba(10, 85, 122, 0.95) 52%, rgba(12, 55, 82, 0.95) 100%);
+			color: #f5fcff;
+			box-shadow: 0 25px 55px rgba(13, 43, 61, 0.25);
+		}
+
+		header::before,
+		header::after {
+			content: "";
+			position: absolute;
+			border-radius: 999px;
+			opacity: 0.28;
+		}
+
+		header::before {
+			width: 240px;
+			height: 240px;
+			top: -60px;
+			right: -40px;
+			background: #ffffff;
+		}
+
+		header::after {
+			width: 190px;
+			height: 190px;
+			left: -36px;
+			bottom: -42px;
+			background: #ffd5a5;
+		}
+
+		.hero-content {
+			position: relative;
+			display: grid;
+			gap: 1rem;
+			z-index: 1;
+		}
+
+		.kicker {
+			margin: 0;
+			font-family: "Space Grotesk", "Outfit", sans-serif;
+			font-size: 0.86rem;
+			letter-spacing: 0.14em;
+			text-transform: uppercase;
+			font-weight: 700;
+			color: #d9f6ff;
+		}
+
+		h1 {
+			margin: 0;
+			font-family: "Space Grotesk", "Outfit", sans-serif;
+			font-size: clamp(1.85rem, 6.4vw, 3.55rem);
+			line-height: 1.06;
+			max-width: 18ch;
+		}
+
+		.hero-subtitle {
+			margin: 0;
+			font-size: clamp(1rem, 2.3vw, 1.12rem);
+			max-width: 55ch;
+			line-height: 1.55;
+			color: #e8f9ff;
+		}
+
+		.badges {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.7rem;
+			margin-top: 0.25rem;
+		}
+
+		.badge {
+			padding: 0.52rem 0.8rem;
+			border-radius: 999px;
+			font-size: 0.84rem;
+			font-weight: 600;
+			background: rgba(255, 255, 255, 0.18);
+			border: 1px solid rgba(255, 255, 255, 0.33);
+			backdrop-filter: blur(4px);
+		}
+
+		main {
+			margin-top: 1.5rem;
+			display: grid;
+			gap: 1.2rem;
+		}
+
+		.panel {
+			background: var(--panel);
+			backdrop-filter: blur(4px);
+			border: 1px solid var(--line);
+			border-radius: 18px;
+			padding: 1.2rem;
+			box-shadow: 0 10px 28px rgba(13, 43, 61, 0.1);
+			opacity: 0;
+			transform: translateY(14px);
+			animation: rise 700ms ease forwards;
+		}
+
+		.grid {
+			display: grid;
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+			gap: 1rem;
+		}
+
+		.metric {
+			padding: 1.1rem 0.95rem;
+			border: 1px solid rgba(26, 143, 200, 0.25);
+			border-radius: 14px;
+			background: linear-gradient(180deg, rgba(255, 255, 255, 0.75), rgba(234, 247, 255, 0.65));
+		}
+
+		.metric h3 {
+			margin: 0;
+			font-family: "Space Grotesk", sans-serif;
+			font-size: clamp(1.3rem, 2.8vw, 1.8rem);
+			color: #0d5f89;
+		}
+
+		.metric p {
+			margin: 0.35rem 0 0;
+			font-size: 0.94rem;
+			color: rgba(13, 43, 61, 0.85);
+			line-height: 1.4;
+		}
+
+		.section-title {
+			margin: 0 0 0.65rem;
+			font-family: "Space Grotesk", sans-serif;
+			font-size: clamp(1.35rem, 3.3vw, 1.85rem);
+		}
+
+		.section-text {
+			margin: 0;
+			line-height: 1.65;
+			color: rgba(13, 43, 61, 0.88);
+			font-size: 1rem;
+		}
+
+		.columns {
+			display: grid;
+			gap: 1rem;
+			grid-template-columns: 1.2fr 1fr;
+		}
+
+		.timeline {
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			display: grid;
+			gap: 0.95rem;
+		}
+
+		.timeline li {
+			display: grid;
+			grid-template-columns: auto 1fr;
+			gap: 0.85rem;
+			align-items: start;
+		}
+
+		.year {
+			padding: 0.38rem 0.52rem;
+			border-radius: 10px;
+			font-family: "Space Grotesk", sans-serif;
+			font-weight: 700;
+			font-size: 0.86rem;
+			background: #0d5f89;
+			color: #f2fbff;
+		}
+
+		.timeline p {
+			margin: 0;
+			font-size: 0.95rem;
+			line-height: 1.5;
+		}
+
+		.tech-pills {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.55rem;
+			margin-top: 0.8rem;
+		}
+
+		.pill {
+			padding: 0.5rem 0.75rem;
+			border-radius: 999px;
+			font-size: 0.83rem;
+			font-weight: 700;
+			border: 1px solid rgba(13, 132, 187, 0.25);
+			background: rgba(239, 248, 255, 0.8);
+			color: #0d5f89;
+		}
+
+		.leaders-head {
+			display: flex;
+			justify-content: space-between;
+			gap: 1rem;
+			align-items: baseline;
+			flex-wrap: wrap;
+		}
+
+		.leaders-grid {
+			margin-top: 0.9rem;
+			display: grid;
+			gap: 0.9rem;
+			grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+		}
+
+		.names-mini {
+			margin-top: 1rem;
+			padding: 0.85rem;
+			border-radius: 12px;
+			border: 1px solid rgba(13, 132, 187, 0.2);
+			background: rgba(239, 248, 255, 0.72);
+		}
+
+		.names-mini h3 {
+			margin: 0;
+			font-family: "Space Grotesk", sans-serif;
+			font-size: 0.98rem;
+		}
+
+		.name-chip-list {
+			margin-top: 0.62rem;
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.45rem;
+		}
+
+		.name-chip {
+			padding: 0.35rem 0.62rem;
+			border-radius: 999px;
+			font-size: 0.82rem;
+			font-weight: 600;
+			border: 1px solid rgba(13, 95, 137, 0.22);
+			background: #ffffff;
+			color: #0d5f89;
+		}
+
+		.names-note {
+			margin: 0.65rem 0 0;
+			font-size: 0.84rem;
+			color: rgba(16, 39, 54, 0.8);
+		}
+
+		.leader-card {
+			border: 1px solid rgba(13, 132, 187, 0.2);
+			border-radius: 14px;
+			overflow: hidden;
+			background: linear-gradient(180deg, rgba(255, 255, 255, 0.93), rgba(236, 246, 255, 0.9));
+			box-shadow: 0 8px 20px rgba(13, 43, 61, 0.08);
+		}
+
+		.leader-photo {
+			width: 100%;
+			height: 220px;
+			object-fit: cover;
+			background: #dbeaf5;
+		}
+
+		.leader-body {
+			padding: 0.75rem;
+		}
+
+		.leader-name {
+			margin: 0;
+			font-size: 1rem;
+			font-family: "Space Grotesk", sans-serif;
+		}
+
+		.leader-role {
+			margin: 0.35rem 0 0;
+			font-size: 0.88rem;
+			line-height: 1.35;
+			color: rgba(16, 39, 54, 0.8);
+		}
+
+		.controls {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 0.85rem;
+		}
+
+		.field {
+			display: grid;
+			gap: 0.4rem;
+		}
+
+		.field label {
+			font-size: 0.85rem;
+			font-weight: 600;
+			color: rgba(16, 39, 54, 0.84);
+		}
+
+		input[type="number"],
+		input[type="date"] {
+			width: 100%;
+			border: 1px solid rgba(14, 142, 198, 0.3);
+			border-radius: 10px;
+			padding: 0.55rem 0.65rem;
+			font-size: 0.95rem;
+			font-family: inherit;
+			background: #fff;
+			color: var(--ink);
+		}
+
+		input:focus {
+			outline: 2px solid rgba(14, 142, 198, 0.26);
+			outline-offset: 1px;
+		}
+
+		.warning {
+			margin: 0.6rem 0 0;
+			font-size: 0.86rem;
+			line-height: 1.4;
+			color: rgba(16, 39, 54, 0.8);
+		}
+
+		.status-line {
+			margin: 0;
+			font-size: 0.88rem;
+			color: rgba(16, 39, 54, 0.75);
+		}
+
+		.status-line.error {
+			color: var(--danger);
+		}
+
+		.value-card {
+			padding: 0.95rem;
+			border-radius: 12px;
+			background: linear-gradient(180deg, #fff8ec, #ffefd9);
+			border: 1px solid rgba(219, 119, 0, 0.25);
+		}
+
+		.value-card h3 {
+			margin: 0;
+			font-size: 0.84rem;
+			text-transform: uppercase;
+			letter-spacing: 0.04em;
+			color: rgba(16, 39, 54, 0.7);
+		}
+
+		.value-card strong {
+			display: block;
+			margin-top: 0.42rem;
+			font-family: "Space Grotesk", sans-serif;
+			font-size: clamp(1.3rem, 3.2vw, 2rem);
+			color: #8f4b00;
+		}
+
+		.small {
+			margin-top: 0.4rem;
+			font-size: 0.86rem;
+			color: rgba(16, 39, 54, 0.8);
+		}
+
+		.sources {
+			display: grid;
+			gap: 0.35rem;
+			font-size: 0.9rem;
+			color: rgba(16, 39, 54, 0.82);
+		}
+
+		.cta {
+			display: flex;
+			gap: 0.7rem;
+			flex-wrap: wrap;
+			margin-top: 0.9rem;
+		}
+
+		.button {
+			text-decoration: none;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			padding: 0.72rem 1rem;
+			border-radius: 11px;
+			font-weight: 700;
+			font-size: 0.92rem;
+			transition: transform 0.18s ease, background 0.25s ease;
+		}
+
+		.button.primary {
+			background: var(--warm);
+			color: #fff;
+		}
+
+		.button.secondary {
+			background: #e9f7ff;
+			border: 1px solid rgba(13, 95, 137, 0.26);
+			color: #0a5a82;
+		}
+
+		.button:hover {
+			transform: translateY(-2px);
+		}
+
+		.button.primary:hover {
+			background: var(--warm-strong);
+		}
+
+		footer {
+			margin-top: 1rem;
+			text-align: center;
+			font-size: 0.9rem;
+			color: rgba(13, 43, 61, 0.72);
+		}
+
+		.closing-note {
+			margin-top: 1rem;
+			padding: 1rem;
+			border-radius: 14px;
+			border: 1px solid rgba(13, 132, 187, 0.2);
+			background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(238, 248, 255, 0.85));
+		}
+
+		.closing-note h3 {
+			margin: 0;
+			font-family: "Space Grotesk", sans-serif;
+			font-size: 1.02rem;
+		}
+
+		.closing-note p {
+			margin: 0.5rem 0 0;
+			font-size: 0.93rem;
+			line-height: 1.5;
+			color: rgba(16, 39, 54, 0.86);
+		}
+
+		.delay-1 {
+			animation-delay: 80ms;
+		}
+
+		.delay-2 {
+			animation-delay: 160ms;
+		}
+
+		.delay-3 {
+			animation-delay: 240ms;
+		}
+
+		@keyframes rise {
+			to {
+				opacity: 1;
+				transform: translateY(0);
+			}
+		}
+
+		@media (max-width: 880px) {
+			.grid {
+				grid-template-columns: 1fr;
+			}
+
+			.columns {
+				grid-template-columns: 1fr;
+			}
+
+			.leaders-grid {
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+			}
+
+			.controls {
+				grid-template-columns: 1fr;
+			}
+		}
+
+		@media (max-width: 560px) {
+			.page {
+				width: min(1100px, calc(100% - 1rem));
+			}
+
+			header {
+				padding: 2.2rem 1rem 1.8rem;
+				border-radius: 20px;
+			}
+
+			.panel {
+				padding: 1rem;
+			}
+
+			.leaders-grid {
+				grid-template-columns: 1fr;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="page">
+		<header>
+			<div class="hero-content">
+				<p class="kicker">Israel Dominance Portal</p>
+				<h1>Israel: History, Technology Dominance, Leadership, and Real-Time War Cost Machine</h1>
+				<p class="hero-subtitle">Explore the historical arc of Israel, its strength in global high-tech sectors, key leaders, and a live calculation engine that estimates conflict spending with adjustable assumptions.</p>
+				<div class="badges" aria-label="Highlight areas">
+					<span class="badge">History Overview</span>
+					<span class="badge">Tech Sector Dominance</span>
+					<span class="badge">Leaders and Profiles</span>
+					<span class="badge">Realtime War Money Counter</span>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<section class="panel delay-1" aria-label="History and technology dominance">
+				<h2 class="section-title">Israel History and Tech Dominance</h2>
+				<div class="columns">
+					<ul class="timeline" aria-label="Israel history timeline">
+						<li>
+							<span class="year">1948</span>
+							<p>Modern Israel is established and begins state-building under difficult regional security conditions.</p>
+						</li>
+						<li>
+							<span class="year">1990s</span>
+							<p>Strong science education, immigration of engineers, and policy programs accelerate high-tech entrepreneurship.</p>
+						</li>
+						<li>
+							<span class="year">2000s</span>
+							<p>Cybersecurity, communications, and semiconductor innovation attract major global R and D investments.</p>
+						</li>
+						<li>
+							<span class="year">Today</span>
+							<p>Israel remains a concentrated innovation hub in AI, defense tech, digital health, agritech, and deep tech.</p>
+						</li>
+					</ul>
+					<div>
+						<p class="section-text">Israel's tech dominance is driven by a dense startup ecosystem, world-class research institutions, export-focused founders, and rapid commercialization of innovation. This ecosystem gives Israel outsized influence in critical sectors relative to its population size.</p>
+						<div class="tech-pills" aria-label="Tech dominance sectors">
+							<span class="pill">Cybersecurity</span>
+							<span class="pill">Artificial Intelligence</span>
+							<span class="pill">Defense Technology</span>
+							<span class="pill">Medical Devices</span>
+							<span class="pill">AgriTech and Water</span>
+							<span class="pill">Semiconductors</span>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="panel delay-2" aria-label="Israel leaders">
+				<div class="leaders-head">
+					<h2 class="section-title">Leaders of Israel</h2>
+					<p id="leadersStatus" class="status-line">Loading leader profiles...</p>
+				</div>
+				<div id="leadersGrid" class="leaders-grid" aria-label="Leaders gallery"></div>
+				<section class="names-mini" aria-label="Top-tier Jews">
+					<h3>Top-tier Jews</h3>
+					<div id="jewishNamesList" class="name-chip-list">
+						<span class="name-chip">Loading names...</span>
+					</div>
+					<p class="names-note">Many more powerful leaders represent Jews.</p>
+				</section>
+			</section>
+
+			<section class="panel delay-3" aria-label="War money counting machine">
+				<h2 class="section-title">War Money Counting Machine</h2>
+				<p id="statusLine" class="status-line">Loading live data...</p>
+				<div class="sources" id="sourcesBox">
+					<div>Sources: preparing...</div>
+				</div>
+				<div class="grid">
+					<article class="metric">
+						<h3 id="israelAnnual">-</h3>
+						<p>Latest Israel military expenditure (USD, annual)</p>
+					</article>
+					<article class="metric">
+						<h3 id="iranAnnual">-</h3>
+						<p>Latest Iran military expenditure (USD, annual)</p>
+					</article>
+					<article class="metric">
+						<h3 id="usdIls">-</h3>
+						<p>Live USD to ILS exchange rate</p>
+					</article>
+				</div>
+
+				<div class="columns">
+					<div class="controls">
+						<div class="field">
+							<label for="startDate">Conflict Start Date</label>
+							<input id="startDate" type="date">
+						</div>
+						<div class="field">
+							<label for="intensity">Mission Intensity Multiplier</label>
+							<input id="intensity" type="number" min="0" step="0.05" value="1">
+						</div>
+						<div class="field">
+							<label for="baseDaily">Base Ops Cost per Day (USD)</label>
+							<input id="baseDaily" type="number" min="0" step="10000" value="0">
+						</div>
+						<div class="field">
+							<label for="reserveDaily">Reserve Cost per Day (USD)</label>
+							<input id="reserveDaily" type="number" min="0" step="10000" value="14000000">
+						</div>
+						<div class="field">
+							<label for="defensePerDay">Interceptors per Day</label>
+							<input id="defensePerDay" type="number" min="0" step="1" value="180">
+						</div>
+						<div class="field">
+							<label for="defenseUnit">Cost per Interceptor (USD)</label>
+							<input id="defenseUnit" type="number" min="0" step="1000" value="50000">
+						</div>
+						<div class="field">
+							<label for="sortiesPerDay">Air Sorties per Day</label>
+							<input id="sortiesPerDay" type="number" min="0" step="1" value="75">
+						</div>
+						<div class="field">
+							<label for="sortieUnit">Cost per Sortie (USD)</label>
+							<input id="sortieUnit" type="number" min="0" step="1000" value="90000">
+						</div>
+					</div>
+					<p class="section-text">The machine updates every second. Server-side feeds refresh automatically and are pushed to all connected users in realtime to keep the estimate continuously moving.</p>
+				</div>
+				<p class="warning">This counter is an estimate model. It combines public macro data with scenario assumptions and is not an official government accounting statement.</p>
+
+				<div class="grid">
+					<article class="value-card">
+						<h3>Total Spend (USD)</h3>
+						<strong id="totalUsd">-</strong>
+						<div class="small" id="elapsedDays">Elapsed: -</div>
+					</article>
+					<article class="value-card">
+						<h3>Total Spend (ILS)</h3>
+						<strong id="totalIls">-</strong>
+						<div class="small" id="fxDate">FX date: -</div>
+					</article>
+					<article class="value-card">
+						<h3>Burn Rate</h3>
+						<strong id="burnRate">-</strong>
+						<div class="small" id="annualShare">Annual share: -</div>
+					</article>
+				</div>
+				<div class="cta" aria-label="Call to action">
+					<a class="button primary" id="resetButton" href="#">Reset To Live Baseline</a>
+					<a class="button secondary" id="syncButton" href="#">Sync Data Now</a>
+				</div>
+			</section>
+		</main>
+
+		<section class="closing-note" aria-label="Closing note">
+			<h3>Closing Note</h3>
+			<p>Jewish communities around the world are often recognized for values such as resilience, commitment to learning, innovation, community support, and cultural continuity.</p>
+			<p>Disclaimer: This website is created only for educational purposes. It is not intended to hurt anyone's feelings, identity, religious beliefs, or community.</p>
+		</section>
+
+		<footer>
+			One page summary: history, leaders, and realtime conflict spend estimation
+		</footer>
+	</div>
+
+	<script src="/socket.io/socket.io.js"></script>
+	<script>
+		const leadersStatus = document.getElementById("leadersStatus");
+		const leadersGrid = document.getElementById("leadersGrid");
+		const jewishNamesList = document.getElementById("jewishNamesList");
+
+		const statusLine = document.getElementById("statusLine");
+		const sourcesBox = document.getElementById("sourcesBox");
+		const israelAnnual = document.getElementById("israelAnnual");
+		const iranAnnual = document.getElementById("iranAnnual");
+		const usdIls = document.getElementById("usdIls");
+
+		const startDate = document.getElementById("startDate");
+		const intensity = document.getElementById("intensity");
+		const baseDaily = document.getElementById("baseDaily");
+		const reserveDaily = document.getElementById("reserveDaily");
+		const defensePerDay = document.getElementById("defensePerDay");
+		const defenseUnit = document.getElementById("defenseUnit");
+		const sortiesPerDay = document.getElementById("sortiesPerDay");
+		const sortieUnit = document.getElementById("sortieUnit");
+
+		const totalUsd = document.getElementById("totalUsd");
+		const totalIls = document.getElementById("totalIls");
+		const burnRate = document.getElementById("burnRate");
+		const annualShare = document.getElementById("annualShare");
+		const elapsedDays = document.getElementById("elapsedDays");
+		const fxDate = document.getElementById("fxDate");
+
+		const resetButton = document.getElementById("resetButton");
+		const syncButton = document.getElementById("syncButton");
+
+		const socket = window.io();
+		let liveData = null;
+
+		function toTitleCase(input) {
+			return input
+				.toLowerCase()
+				.split(" ")
+				.filter(Boolean)
+				.map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+				.join(" ");
+		}
+
+		function setLeadersStatus(message, isError = false) {
+			leadersStatus.textContent = message;
+			leadersStatus.classList.toggle("error", isError);
+		}
+
+		function isLikelyLeader(item) {
+			const text = `${item.name} ${item.description}`.toLowerCase();
+			const hasIsraelTerm = /israel|israeli/.test(text);
+			const hasLeaderRole = /prime minister|president|defen[cs]e|minister|politician|leader/.test(text);
+			return hasIsraelTerm && hasLeaderRole;
+		}
+
+		function renderLeaders(items) {
+			leadersGrid.innerHTML = "";
+
+			if (items.length === 0) {
+				const empty = document.createElement("p");
+				empty.className = "section-text";
+				empty.textContent = "No leader data found in data/representations.json.";
+				leadersGrid.append(empty);
+				return;
+			}
+
+			for (const item of items) {
+				const card = document.createElement("article");
+				card.className = "leader-card";
+
+				const photo = document.createElement("img");
+				photo.className = "leader-photo";
+				photo.src = item.photo;
+				photo.alt = item.name;
+				photo.loading = "lazy";
+				photo.decoding = "async";
+				photo.addEventListener("error", () => {
+					photo.style.display = "none";
+				});
+
+				const body = document.createElement("div");
+				body.className = "leader-body";
+
+				const name = document.createElement("h3");
+				name.className = "leader-name";
+				name.textContent = toTitleCase(item.name.trim());
+
+				const role = document.createElement("p");
+				role.className = "leader-role";
+				role.textContent = item.description || "Leadership profile";
+
+				body.append(name, role);
+				card.append(photo, body);
+				leadersGrid.append(card);
+			}
+		}
+
+		function renderJewishNames(items) {
+			jewishNamesList.innerHTML = "";
+
+			if (items.length === 0) {
+				const fallback = document.createElement("span");
+				fallback.className = "name-chip";
+				fallback.textContent = "No names found";
+				jewishNamesList.append(fallback);
+				return;
+			}
+
+			for (const item of items) {
+				const chip = document.createElement("span");
+				chip.className = "name-chip";
+				chip.textContent = toTitleCase(item.name.trim());
+				jewishNamesList.append(chip);
+			}
+		}
+
+		async function loadLeaders() {
+			try {
+				const response = await fetch("./data/representations.json", { cache: "no-store" });
+				if (!response.ok) {
+					throw new Error("Could not load data/representations.json");
+				}
+
+				const raw = await response.json();
+				if (!Array.isArray(raw)) {
+					throw new Error("Leader data format is invalid");
+				}
+
+				const normalized = raw
+					.filter((item) => item && typeof item.name === "string" && typeof item.photo === "string")
+					.map((item) => ({
+						name: item.name.trim(),
+						photo: item.photo,
+						description: typeof item.Description === "string" ? item.Description : (typeof item.description === "string" ? item.description : "")
+					}))
+					.filter((item) => item.name.length > 0 && item.photo.length > 0);
+
+				const uniqueByName = [];
+				const seen = new Set();
+				for (const item of normalized) {
+					const key = item.name.toLowerCase();
+					if (seen.has(key)) {
+						continue;
+					}
+					seen.add(key);
+					uniqueByName.push(item);
+				}
+
+				const leaders = uniqueByName.filter(isLikelyLeader);
+				const selected = leaders.length > 0 ? leaders : uniqueByName.slice(0, 6);
+
+				renderLeaders(selected);
+				renderJewishNames(uniqueByName);
+				setLeadersStatus(`${selected.length} leader profiles loaded.`);
+			} catch (error) {
+				renderLeaders([]);
+				renderJewishNames([]);
+				setLeadersStatus(error.message, true);
+			}
+		}
+
+		function clamp(value, min, max) {
+			if (!Number.isFinite(value)) {
+				return min;
+			}
+			return Math.min(max, Math.max(min, value));
+		}
+
+		function formatCurrency(value, currency, maximumFractionDigits = 0) {
+			if (!Number.isFinite(value)) {
+				return "-";
+			}
+			return new Intl.NumberFormat("en-US", {
+				style: "currency",
+				currency,
+				maximumFractionDigits
+			}).format(value);
+		}
+
+		function setDefaultStartDate() {
+			if (startDate.value) {
+				return;
+			}
+
+			const now = new Date();
+			now.setDate(now.getDate() - 30);
+			startDate.value = now.toISOString().slice(0, 10);
+		}
+
+		function setStatus(message, isError = false) {
+			statusLine.textContent = message;
+			statusLine.classList.toggle("error", isError);
+		}
+
+		function getNumberInput(input, fallback = 0) {
+			const value = Number(input.value);
+			if (!Number.isFinite(value)) {
+				return fallback;
+			}
+			return Math.max(0, value);
+		}
+
+		function computeNow() {
+			const now = Date.now();
+			const startMs = Date.parse(startDate.value || "");
+			const validStartMs = Number.isFinite(startMs) ? startMs : now;
+			const elapsedMs = Math.max(0, now - validStartMs);
+			const elapsedDaysValue = elapsedMs / (24 * 60 * 60 * 1000);
+
+			const missionIntensity = clamp(getNumberInput(intensity, 1), 0, 10);
+			const base = getNumberInput(baseDaily);
+			const reserve = getNumberInput(reserveDaily);
+			const defCount = getNumberInput(defensePerDay);
+			const defUnit = getNumberInput(defenseUnit);
+			const sorties = getNumberInput(sortiesPerDay);
+			const sortieCost = getNumberInput(sortieUnit);
+
+			const dailyBurn = (base + reserve + defCount * defUnit + sorties * sortieCost) * missionIntensity;
+			const totalCostUsd = dailyBurn * elapsedDaysValue;
+
+			const fxIls = liveData && liveData.fx && Number.isFinite(liveData.fx.ils) ? liveData.fx.ils : null;
+			const totalCostIls = fxIls ? totalCostUsd * fxIls : null;
+
+			const annual = liveData && liveData.israelMilitarySpend ? liveData.israelMilitarySpend.usd : null;
+			const annualPercent = annual && annual > 0 ? (totalCostUsd * 100) / annual : null;
+
+			totalUsd.textContent = formatCurrency(totalCostUsd, "USD");
+			totalIls.textContent = totalCostIls ? formatCurrency(totalCostIls, "ILS") : "-";
+			burnRate.textContent = formatCurrency(dailyBurn, "USD") + " / day";
+			annualShare.textContent = annualPercent ? `${annualPercent.toFixed(2)}% of latest annual Israel military spend` : "Annual share: unavailable";
+			elapsedDays.textContent = `Elapsed: ${elapsedDaysValue.toFixed(2)} days`;
+		}
+
+		function applyBaselineIfPresent() {
+			if (!liveData || !liveData.baseline) {
+				return;
+			}
+
+			const assumptions = liveData.baseline.assumptions || {};
+			const fallbackBase = liveData.baseline.dailyBurnUsd || 0;
+			baseDaily.value = Math.round((fallbackBase - (assumptions.reserveCostPerDayUsd || 0)) || 0);
+			intensity.value = assumptions.missionIntensity || 1;
+			reserveDaily.value = assumptions.reserveCostPerDayUsd || 0;
+			defensePerDay.value = assumptions.defensePerDay || 0;
+			defenseUnit.value = assumptions.defenseUnitCostUsd || 0;
+			sortiesPerDay.value = assumptions.sortiePerDay || 0;
+			sortieUnit.value = assumptions.sortieUnitCostUsd || 0;
+		}
+
+		function renderLiveData(data) {
+			liveData = data;
+			const stale = Boolean(data && data.stale);
+			const fetchedAt = data && data.fetchedAt ? new Date(data.fetchedAt) : null;
+			const fetchedLabel = fetchedAt && Number.isFinite(fetchedAt.getTime()) ? fetchedAt.toLocaleString() : "unknown time";
+
+			if (stale) {
+				setStatus(`Using cached data: ${data.staleReason || "source temporarily unavailable"}`, true);
+			} else {
+				setStatus(`Live data updated: ${fetchedLabel}`);
+			}
+
+			const isr = data && data.israelMilitarySpend;
+			const irn = data && data.iranMilitarySpend;
+			const fx = data && data.fx;
+
+			israelAnnual.textContent = isr ? `${formatCurrency(isr.usd, "USD")} (${isr.year})` : "Unavailable";
+			iranAnnual.textContent = irn ? `${formatCurrency(irn.usd, "USD")} (${irn.year})` : "Unavailable";
+			usdIls.textContent = fx && Number.isFinite(fx.ils) ? fx.ils.toFixed(4) : "Unavailable";
+
+			fxDate.textContent = fx && fx.date ? `FX date: ${fx.date}` : "FX date: unavailable";
+
+			sourcesBox.innerHTML = "";
+			const source1 = document.createElement("div");
+			source1.textContent = `Military source: ${data.sources && data.sources.militarySpend ? data.sources.militarySpend : "N/A"}`;
+			const source2 = document.createElement("div");
+			source2.textContent = `FX source: ${data.sources && data.sources.fx ? data.sources.fx : "N/A"}`;
+			sourcesBox.append(source1, source2);
+
+			if (Number(baseDaily.value) === 0) {
+				applyBaselineIfPresent();
+			}
+			computeNow();
+		}
+
+		async function syncDataNow() {
+			try {
+				setStatus("Syncing with server...");
+				const response = await fetch("/api/live-data", { cache: "no-store" });
+				if (!response.ok) {
+					throw new Error("Sync request failed");
+				}
+
+				const data = await response.json();
+				renderLiveData(data);
+			} catch (error) {
+				setStatus(`Could not sync now: ${error.message}`, true);
+			}
+		}
+
+		socket.on("connect", () => {
+			setStatus("Connected. Waiting for realtime updates...");
+		});
+
+		socket.on("disconnect", () => {
+			setStatus("Disconnected from realtime stream. Reconnecting...", true);
+		});
+
+		socket.on("data:update", (data) => {
+			renderLiveData(data);
+		});
+
+		const recalcInputs = [
+			startDate,
+			intensity,
+			baseDaily,
+			reserveDaily,
+			defensePerDay,
+			defenseUnit,
+			sortiesPerDay,
+			sortieUnit
+		];
+
+		for (const input of recalcInputs) {
+			input.addEventListener("input", computeNow);
+		}
+
+		resetButton.addEventListener("click", (event) => {
+			event.preventDefault();
+			applyBaselineIfPresent();
+			computeNow();
+		});
+
+		syncButton.addEventListener("click", (event) => {
+			event.preventDefault();
+			syncDataNow();
+		});
+
+		loadLeaders();
+		setDefaultStartDate();
+		computeNow();
+		syncDataNow();
+		window.setInterval(computeNow, 1000);
+	</script>
+</body>
+</html>

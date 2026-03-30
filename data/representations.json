@@ -1,0 +1,78 @@
+[
+  {
+    "name": "Benjamin Netanyahu",
+    "photo": "data/photos/benjamin-netanyahu.jpg",
+    "Description" : "Prime minister of Israel"
+  },
+  {
+    "name": "Antony Blinken",
+    "photo": "data/photos/antony-blinken.jpg",
+    "Description" : "U.S. Secretary of State"
+  },
+  {
+    "name": "Isaac Herzog",
+    "photo": "data/photos/isaac-herzog.jpg",
+    "Description" : "President of Israel"
+  },
+  {
+    "name": "yoav galant",
+    "photo": "data/photos/yoav-galant.jpg",
+    "Description" : "Defence Israeli politician"
+  },
+  {
+    "name": "Ronald lauder",
+    "photo": "data/photos/ronald-lauder.jpg",
+    "Description" : "President, world jewish congress"
+  },
+  {
+    "name": "Sam Altman",
+    "photo": "data/photos/sam-altman.jpg",
+    "Description" : "CEO of OpenAI"
+  },
+  {
+    "name": "isacc herzog",
+    "photo": "data/photos/isaac-herzog.jpg",
+    "Description" : "President of Israel"
+  },
+  {
+    "name": "david nahmad ",
+    "photo": "data/photos/david-nahmad.jpg",
+    "Description" : "billionaire art dealer"
+  },
+  {
+    "name": "albert einstein",
+    "photo": "data/photos/albert-einstein.jpg",
+    "Description" : "Theoretical physicist"
+  },
+  {
+    "name": "Jerry seinfeld ",
+    "photo": "data/photos/jerry-seinfeld.jpg",
+    "Description" : "Comedian and actor"
+  },
+  {
+    "name": "stan lee",
+    "photo": "data/photos/stan-lee.jpg",
+    "Description" : "Comic book writer and editor"
+  },
+  {
+    "name": "doug emhoff",
+    "photo": "data/photos/doug-emhoff.jpg",
+    "Description" : "Vice President of the United States"
+  },
+  {
+    "name": "Elie Wiesel",
+    "photo": "data/photos/elie-wiesel.jpg",
+    "Description" : "Nobel laureate, Holocaust survivor, author"
+  },
+  {
+    "name": "Steven Spielberg",
+    "photo": "data/photos/steven-spielberg.jpg",
+    "Description" : "Acclaimed filmmaker and director"
+  },
+  {
+    "name": "John Stewart",
+    "photo": "data/photos/john-stewart.jpg",
+    "Description" : "Journalist and political commentator"
+  }
+]
+

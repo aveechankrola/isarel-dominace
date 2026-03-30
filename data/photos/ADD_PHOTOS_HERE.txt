@@ -1,0 +1,53 @@
+HOW TO ADD HIGH-DEFINITION PHOTOS
+
+Follow these steps to add clear, high-quality photos to your representation board:
+
+1. PHOTO REQUIREMENTS
+   - Format: JPG, PNG, WebP (JPG recommended for smaller file size)
+   - Resolution: 800x1000px or higher (minimum 600px width)
+   - File size: 100KB - 500KB for best performance
+   - Quality: Save at 85-95% quality to balance clarity and file size
+   - Aspect ratio: Portrait (taller than wide) works best
+
+2. FILE NAMING
+   - Use the exact filename from your representations.json file
+   - Examples: benjamin-netanyahu.jpg, elie-wiesel.jpg, steven-spielberg.jpg
+   - Use lowercase with hyphens (no spaces)
+   - Place all photos in this folder: data/photos/
+
+3. STEPS TO ADD A PHOTO
+   a) Find or take a high-quality photo of the person
+   b) Edit the image (crop, resize) to portrait format ~600x800px or larger
+   c) Save as JPG with 85-90% quality using your image editor
+   d) Rename the file to match your representations.json entry
+   e) Copy the file into the data/photos/ folder
+   f) Refresh your browser to see the image appear on the site
+
+4. RECOMMENDED TOOLS
+   - Free: Canva, Pixlr, GIMP, or Paint.NET
+   - Online: TinyJPG.com (compress while keeping quality)
+   - Crop to portrait: Remove extra background on sides
+   - Resize: Use "fit to" 600-800px width
+   - Export: Save as JPG at 85% quality
+
+5. TROUBLESHOOTING
+   - Image not showing? Check filename matches exactly in representations.json
+   - Image blurry? Re-export at higher resolution (800x1000px minimum)
+   - File too large? Compress using TinyJPG or lower quality to 80%
+   - Wrong size? Crop to portrait orientation first
+
+6. CURRENT PEOPLE NEEDING PHOTOS
+   - benjamin-netanyahu.jpg
+   - antony-blinken.jpg
+   - isaac-herzog.jpg
+   - yoav-galant.jpg
+   - ronald-lauder.jpg
+   - sam-altman.jpg
+   - david-nahmad.jpg
+   - albert-einstein.jpg
+   - jerry-seinfeld.jpg
+   - stan-lee.jpg
+   - doug-emhoff.jpg
+   - elie-wiesel.jpg
+   - steven-spielberg.jpg
+   - john-stewart.jpg
